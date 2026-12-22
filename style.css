@@ -568,6 +568,10 @@ ul {
   position: relative;
 }
 
+.timeline-item + .timeline-item {
+  margin-top: 1.25rem;
+}
+
 .timeline-dot {
   position: absolute;
   left: -1.75rem;
