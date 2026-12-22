@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Jha | BCA (AI &amp; ML) Student Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Rohit Jha, a BCA student specializing in Artificial Intelligence, Machine Learning, and Full Stack Web Development."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("portfolio-theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute(
+        "data-theme",
+        saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light"
+      );
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Rohit Jha home">
+        RJ<span class="accent">.</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#badges">Badges</a>
+        <a href="#contact">Contact</a>
+        <!-- Tip: Save your resume.pdf in this folder and change href below to "resume.pdf" -->
+        <a
+          href="https://portfolio-alpha-orcin-71.vercel.app/resume.pdf"
+          class="btn btn-sm btn-outline"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          id="menu-toggle"
+          class="icon-btn menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Collaborations
+          </p>
+          <h1>Hello! I'm <span class="accent">Rohit Jha</span></h1>
+          <p class="hero-role">BCA (AI &amp; ML) Student &middot; AI/ML &amp; Full Stack Developer</p>
+          <p class="hero-bio">
+            I am a passionate BCA student specializing in Artificial Intelligence and Machine Learning.
+            I enjoy designing intelligent deep learning models, robust Java applications, and
+            high-performance full-stack web solutions that turn complex data insights into practical
+            real-world applications.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <div class="hero-social">
+            <a
+              href="https://github.com/rohit200573-commits"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rohit-sharma-ab3784381"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              href="mailto:rohit200573@gmail.com"
+              aria-label="Email Rohit Jha"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              rohit200573@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick profile summary">
+          <div class="avatar-frame">
+            <img
+              src="assets/profile.jpg"
+              alt="Portrait of Rohit Jha"
+              class="avatar-photo"
+              width="168"
+              height="168"
+              decoding="async"
+            />
+          </div>
+          <div class="hero-card-stats">
+            <div class="stat">
+              <span class="stat-value">BCA</span>
+              <span class="stat-label">Poornima University</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">4+</span>
+              <span class="stat-label">Featured Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">17</span>
+              <span class="stat-label">Badges &amp; Certs</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">Now</span>
+              <span class="stat-label">Seeking Internships</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Introduction</p>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-card">
+          <p>
+            I am <strong>Rohit Jha</strong>, a driven BCA student specializing in Artificial Intelligence
+            and Machine Learning. My passion lies at the intersection of computer vision, deep neural
+            networks, and modern software development.
+          </p>
+          <p>
+            Through academic coursework and hands-on independent engineering projects, I focus on
+            building intelligent systems that extract actionable intelligence from data. Whether training
+            Convolutional Neural Networks, crafting scalable Java microservices, or building responsive
+            React web interfaces, I strive for performance, clean architecture, and intuitive user
+            experiences.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Expertise Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">What I Do</p>
+          <h2>Skills &amp; Expertise</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Programming &amp; Core Logic</h3>
+            <p class="card-subtitle">Object-oriented software development &amp; algorithmic problem solving</p>
+            <p>
+              Constructing robust software architectures, backend algorithms, and object-oriented
+              systems using Java, Python, and JavaScript.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">AI</div>
+            <h3>AI, ML &amp; Data Science</h3>
+            <p class="card-subtitle">Neural Networks, Deep Learning &amp; Computer Vision</p>
+            <p>
+              Training artificial neural networks, computer vision tools, image classification models,
+              data wrangling pipelines, and predictive analytics.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">FS</div>
+            <h3>Full Stack Web Development</h3>
+            <p class="card-subtitle">Modern web applications &amp; REST API backend engineering</p>
+            <p>
+              Developing single-page React interfaces, Node.js REST API servers, MongoDB database
+              models, and responsive cross-browser user interfaces.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">CI</div>
+            <h3>Tools &amp; Environment</h3>
+            <p class="card-subtitle">Version control, CI/CD workflows &amp; ML development environments</p>
+            <p>
+              Managing software source repositories, automated deployments on Vercel, interactive
+              data science notebooks in Google Colab, and VS Code productivity.
+            </p>
+          </article>
+        </div>
+
+        <!-- Tech Stack Pills -->
+        <div class="tech-stack">
+          <h3>Tech Stack &amp; Tools</h3>
+          <ul class="pill-list" aria-label="Technologies and tools">
+            <li><a href="https://python.org" target="_blank" rel="noopener noreferrer">Python</a></li>
+            <li><a href="https://en.cppreference.com/w/c" target="_blank" rel="noopener noreferrer">C</a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">HTML</a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">CSS</a></li>
+            <li><a href="https://mongodb.com" target="_blank" rel="noopener noreferrer">MongoDB</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://git-scm.com" target="_blank" rel="noopener noreferrer">Git</a></li>
+            <li><a href="https://linux.org" target="_blank" rel="noopener noreferrer">Linux</a></li>
+            <li><a href="https://code.visualstudio.com" target="_blank" rel="noopener noreferrer">VS Code</a></li>
+            <li><a href="https://www.microsoft.com/microsoft-365" target="_blank" rel="noopener noreferrer">MS Office</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Background</p>
+          <h2>Education &amp; Experience</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">NOW</span>
+              <h3>BCA Student (Artificial Intelligence &amp; Machine Learning)</h3>
+              <p class="timeline-org">Poornima University</p>
+              <p>
+                Engineered practical Machine Learning algorithms, deep learning vision models, and
+                scalable full-stack web platforms while building deep technical mastery in AI concepts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-tag">Portfolio</p>
+            <h2>My Projects</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full Stack</button>
+          </div>
+        </div>
+
+        <div class="grid grid-2" id="project-grid">
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="project-category">AI / Deep Learning &amp; Computer Vision</span>
+            </div>
+            <h3>Brain Tumor Detection using Deep Learning</h3>
+            <p>
+              A high-precision deep learning diagnostic solution designed to detect and classify brain
+              tumors from MRI scans. Utilizing TensorFlow, Keras, and transfer learning with MobileNetV2
+              architecture, the model preprocesses medical images, performs feature extraction, and
+              classifies tumor presence with state-of-the-art accuracy.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>TensorFlow</li>
+              <li>Python</li>
+              <li>Keras</li>
+              <li>OpenCV</li>
+              <li>MobileNetV2</li>
+            </ul>
+            <a
+              href="https://github.com/rohit200573-commits/Brain-Tumor-Detection.git"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Code <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="project-category">AI / Smart Web Platform</span>
+            </div>
+            <h3>AI Career Counselor</h3>
+            <p>
+              An interactive AI-powered career counseling platform that evaluates user profiles,
+              skillsets, and academic history to generate personalized career trajectories. Built with
+              React, Node.js, and generative AI APIs to provide real-time recommendations, skill gap
+              analysis, and growth pathways.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>OpenAI API</li>
+            </ul>
+            <a
+              href="https://github.com/vasu2012-coder/AI-Career-Councelor.git"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Code <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="project-category">Full Stack Web Application</span>
+            </div>
+            <h3>E-Commerce Web Application</h3>
+            <p>
+              A full-featured e-commerce platform built on the MERN stack. Features secure user
+              authentication, interactive product catalog filters, real-time shopping cart management,
+              state persistence, and responsive UI design tailored for desktop and mobile devices.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>JWT Auth</li>
+            </ul>
+            <a
+              href="https://github.com/rohit200573-commits/E-Commerce-Web-App.git"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Code <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <span class="project-category">Full Stack Productivity Tool</span>
+            </div>
+            <h3>Task Management Application</h3>
+            <p>
+              A streamlined workflow and task management suite designed to organize daily objectives,
+              assign task priorities, track execution progress, and maintain persistent user state with
+              real-time updates and an intuitive UI layout.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB</li>
+              <li>Tailwind CSS</li>
+            </ul>
+            <a
+              href="https://github.com/rohit200573-commits/Task-Management-Application.git"
+              class="project-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Code <span aria-hidden="true">&rarr;</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges & Certifications Section -->
+    <section class="section" id="badges">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-tag">Credentials</p>
+            <h2>Badges &amp; Certifications</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter badges and certificates by issuer">
+            <button class="badge-filter-btn active" type="button" data-badge-filter="all" aria-pressed="true">All (17)</button>
+            <button class="badge-filter-btn" type="button" data-badge-filter="gcp" aria-pressed="false">Google Cloud (5)</button>
+            <button class="badge-filter-btn" type="button" data-badge-filter="mongodb" aria-pressed="false">MongoDB (5)</button>
+            <button class="badge-filter-btn" type="button" data-badge-filter="sas" aria-pressed="false">SAS (5)</button>
+            <button class="badge-filter-btn" type="button" data-badge-filter="nptel" aria-pressed="false">NPTEL (2)</button>
+          </div>
+        </div>
+
+        <!-- Digital Badges -->
+        <div class="cred-group" id="digital-badges-group">
+          <h3 class="cred-heading">Digital Badges</h3>
+          <div class="badge-grid">
+            <article class="badge-card" data-issuer="gcp">
+              <a href="assets/badges/google-cloud-engineering.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Google Cloud Engineering Certificate badge">
+                <img src="assets/badges/google-cloud-engineering.png" alt="Google Cloud Engineering Certificate badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Google Cloud Engineering</h4>
+              <p class="badge-meta">Google Cloud &middot; Certificate</p>
+            </article>
+
+            <article class="badge-card" data-issuer="gcp">
+              <a href="assets/badges/gcp-terraform.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Build Infrastructure with Terraform on Google Cloud badge">
+                <img src="assets/badges/gcp-terraform.png" alt="Build Infrastructure with Terraform on Google Cloud skill badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Build Infrastructure with Terraform</h4>
+              <p class="badge-meta">Google Cloud &middot; Intermediate</p>
+            </article>
+
+            <article class="badge-card" data-issuer="gcp">
+              <a href="assets/badges/gcp-network.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Develop Your Google Cloud Network badge">
+                <img src="assets/badges/gcp-network.png" alt="Develop Your Google Cloud Network skill badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Develop Your Google Cloud Network</h4>
+              <p class="badge-meta">Google Cloud &middot; Intermediate</p>
+            </article>
+
+            <article class="badge-card" data-issuer="gcp">
+              <a href="assets/badges/gcp-load-balancing.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Implement Load Balancing on Compute Engine badge">
+                <img src="assets/badges/gcp-load-balancing.png" alt="Implement Load Balancing on Compute Engine skill badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Load Balancing on Compute Engine</h4>
+              <p class="badge-meta">Google Cloud &middot; Introductory</p>
+            </article>
+
+            <article class="badge-card" data-issuer="gcp">
+              <a href="assets/badges/gcp-app-dev.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Set Up an App Dev Environment on Google Cloud badge">
+                <img src="assets/badges/gcp-app-dev.png" alt="Set Up an App Dev Environment on Google Cloud skill badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>App Dev Environment on Google Cloud</h4>
+              <p class="badge-meta">Google Cloud &middot; Introductory</p>
+            </article>
+
+            <article class="badge-card" data-issuer="sas">
+              <a href="assets/badges/sas-ml-viya.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Machine Learning Using SAS Viya badge">
+                <img src="assets/badges/sas-ml-viya.png" alt="Machine Learning Using SAS Viya badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Machine Learning Using SAS Viya</h4>
+              <p class="badge-meta">SAS &middot; Advanced Analytics</p>
+            </article>
+
+            <article class="badge-card" data-issuer="sas">
+              <a href="assets/badges/sas-statistics-ml.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Statistics You Need to Know for Machine Learning badge">
+                <img src="assets/badges/sas-statistics-ml.png" alt="Statistics You Need to Know for Machine Learning badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Statistics for Machine Learning</h4>
+              <p class="badge-meta">SAS &middot; Data Science</p>
+            </article>
+
+            <article class="badge-card" data-issuer="sas">
+              <a href="assets/badges/sas-text-analytics.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open SAS Visual Text Analytics in SAS Viya badge">
+                <img src="assets/badges/sas-text-analytics.png" alt="SAS Visual Text Analytics in SAS Viya badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>SAS Visual Text Analytics in Viya</h4>
+              <p class="badge-meta">SAS &middot; Data Science</p>
+            </article>
+
+            <article class="badge-card" data-issuer="sas">
+              <a href="assets/badges/sas-accelerating-code.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open Accelerating SAS Code on the SAS Viya Platform badge">
+                <img src="assets/badges/sas-accelerating-code.png" alt="Accelerating SAS Code on the SAS Viya Platform badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>Accelerating SAS Code on Viya</h4>
+              <p class="badge-meta">SAS &middot; Programming</p>
+            </article>
+
+            <article class="badge-card" data-issuer="sas">
+              <a href="assets/badges/sas-programming-1.png" target="_blank" rel="noopener noreferrer" class="badge-img-wrap" aria-label="Open SAS Programming 1 Essentials badge">
+                <img src="assets/badges/sas-programming-1.png" alt="SAS Programming 1 Essentials badge" loading="lazy" decoding="async" />
+              </a>
+              <h4>SAS Programming 1: Essentials</h4>
+              <p class="badge-meta">SAS &middot; Programming</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Certificates -->
+        <div class="cred-group" id="certificates-group">
+          <h3 class="cred-heading">Certificates</h3>
+          <div class="grid grid-2">
+            <article class="cert-card" data-issuer="mongodb">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-mongodb">MongoDB</span>
+                <span class="cert-date">Jul 25, 2026</span>
+              </div>
+              <h4>Building AI Agents with MongoDB</h4>
+              <p class="cert-meta">Skill Badge Proof of Completion</p>
+              <div class="cert-links">
+                <a href="assets/certificates/mongodb-ai-agents.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+                <a href="https://www.credly.com/badges/332b53b5-4fe6-4235-a878-aa290d1c1466" target="_blank" rel="noopener noreferrer" class="cert-verify">Verify on Credly &#8599;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="mongodb">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-mongodb">MongoDB</span>
+                <span class="cert-date">Jul 25, 2026</span>
+              </div>
+              <h4>Building RAG Apps Using MongoDB</h4>
+              <p class="cert-meta">Skill Badge Proof of Completion</p>
+              <div class="cert-links">
+                <a href="assets/certificates/mongodb-rag-apps.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+                <a href="https://www.credly.com/badges/9c93667b-ed25-4372-b09f-015ad9f369e4" target="_blank" rel="noopener noreferrer" class="cert-verify">Verify on Credly &#8599;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="mongodb">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-mongodb">MongoDB</span>
+                <span class="cert-date">Jul 25, 2026</span>
+              </div>
+              <h4>Building AI-Powered Search with MongoDB Vector Search</h4>
+              <p class="cert-meta">Skill Badge Proof of Completion</p>
+              <div class="cert-links">
+                <a href="assets/certificates/mongodb-vector-search.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+                <a href="https://www.credly.com/badges/d2ec1461-08ab-43eb-acf3-7014c4f0121e" target="_blank" rel="noopener noreferrer" class="cert-verify">Verify on Credly &#8599;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="mongodb">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-mongodb">MongoDB</span>
+                <span class="cert-date">Jul 25, 2026</span>
+              </div>
+              <h4>AI and Innovation: How MongoDB Enables a Resilient AI Strategy</h4>
+              <p class="cert-meta">AI Data Strategy with MongoDB</p>
+              <div class="cert-links">
+                <a href="assets/certificates/mongodb-ai-strategy.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+                <a href="https://www.credly.com/go/DyyglTcN" target="_blank" rel="noopener noreferrer" class="cert-verify">Verify on Credly &#8599;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="mongodb">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-mongodb">MongoDB</span>
+                <span class="cert-date">Jul 13, 2026</span>
+              </div>
+              <h4>MongoDB Basics for Students</h4>
+              <p class="cert-meta">Skill Badge Proof of Completion</p>
+              <div class="cert-links">
+                <a href="assets/certificates/mongodb-basics-students.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+                <a href="https://www.credly.com/badges/14fbc1b4-91cf-4915-8fc8-659533d25681" target="_blank" rel="noopener noreferrer" class="cert-verify">Verify on Credly &#8599;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="nptel">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-nptel">NPTEL &middot; IIT Kharagpur</span>
+                <span class="cert-date">Aug–Oct 2026</span>
+              </div>
+              <h4>The Science of Happiness and Wellbeing</h4>
+              <p class="cert-meta">Elite &middot; Score: 72% &middot; 8-week course (3 credits)</p>
+              <div class="cert-links">
+                <a href="assets/certificates/nptel-science-of-happiness.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+              </div>
+            </article>
+
+            <article class="cert-card" data-issuer="nptel">
+              <div class="cert-top">
+                <span class="issuer-pill issuer-nptel">NPTEL &middot; IIT Kanpur</span>
+                <span class="cert-date">Feb–Apr 2026</span>
+              </div>
+              <h4>Enhancing Soft Skills and Personality</h4>
+              <p class="cert-meta">Elite &middot; Score: 62% &middot; 8-week course (3 credits)</p>
+              <div class="cert-links">
+                <a href="assets/certificates/nptel-soft-skills-personality.pdf" target="_blank" rel="noopener noreferrer" class="project-link">View PDF &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <p class="section-tag">Get In Touch</p>
+          <h2>Let's Connect</h2>
+          <p class="contact-text">
+            I am actively seeking software engineering internships, AI/ML research collaborations,
+            and full-stack development opportunities. Feel free to email me at
+            <a href="mailto:rohit200573@gmail.com" class="accent"><strong>rohit200573@gmail.com</strong></a>
+            or connect on LinkedIn and GitHub!
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:rohit200573@gmail.com" class="btn btn-primary">Email Me</a>
+            <a
+              href="https://www.linkedin.com/in/rohit-sharma-ab3784381"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn Profile
+            </a>
+            <a
+              href="https://github.com/rohit200573-commits"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Profile
+            </a>
+            <a
+              href="https://portfolio-alpha-orcin-71.vercel.app/resume.pdf"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Rohit Jha. Built as a simple student portfolio.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
